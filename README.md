@@ -42,7 +42,7 @@ See [`docs/architecture.md`](docs/architecture.md) for the full design.
 ## Quickstart (offline, no keys)
 
 ```bash
-git clone <your-repo-url> pulseagent && cd pulseagent
+git clone https://github.com/hirenoble/PulseAgent.git pulseagent && cd pulseagent
 python -m venv .venv && source .venv/bin/activate
 pip install -e .            # core install: just numpy
 
