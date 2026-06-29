@@ -1,0 +1,45 @@
+{
+  "all_passed": true,
+  "metrics": {
+    "theme_coherence": {
+      "value": 0.9827,
+      "target": 0.7,
+      "passed": true
+    },
+    "coverage": {
+      "value": 0.7895,
+      "target": 0.75,
+      "passed": true
+    },
+    "emerging_theme_recall": {
+      "value": 0.6667,
+      "target": 0.6,
+      "passed": true
+    },
+    "source_grounding": {
+      "value": 1.0,
+      "target": 1.0,
+      "passed": true
+    },
+    "digest_faithfulness": {
+      "value": 1.0,
+      "target": 0.95,
+      "passed": true
+    },
+    "retrieval_relevance": {
+      "value": 0.2203,
+      "target": 0.2,
+      "passed": true
+    },
+    "latency_seconds": {
+      "value": 0.0374,
+      "target": 120.0,
+      "passed": true
+    },
+    "pm_rated_usefulness": {
+      "value": 0.7,
+      "target": 0.7,
+      "passed": true
+    }
+  }
+}

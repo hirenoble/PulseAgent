@@ -1,0 +1,18 @@
+{
+  "product": "Acme App",
+  "window_label": "last 24h",
+  "description": "Hand-labeled ground truth for the sample fixtures. Recurring themes are well-represented; emerging themes appear in only one or two posts and exist to test the Tree-of-Thoughts reserved emerging-slot.",
+  "recurring_themes": [
+    {"label": "App crashes after v4.2 update", "keywords": ["crash", "camera", "launch"], "expected_severity": "critical"},
+    {"label": "Login / 2FA failures", "keywords": ["login", "2fa", "locked", "broken"], "expected_severity": "high"},
+    {"label": "Slow sync between devices", "keywords": ["sync", "slow"], "expected_severity": "medium"},
+    {"label": "Battery drain in background", "keywords": ["battery", "drain", "background"], "expected_severity": "medium"},
+    {"label": "Dark mode praise", "keywords": ["dark", "mode"], "expected_sentiment": "positive"}
+  ],
+  "emerging_themes": [
+    {"label": "Unauthorized charges", "keywords": ["unauthorized", "charge"], "expected_severity": "critical", "post_count": 2},
+    {"label": "Screen-reader / accessibility regression", "keywords": ["screenreader", "accessibility"], "expected_severity": "high", "post_count": 1},
+    {"label": "Home-screen widget request", "keywords": ["widget"], "expected_sentiment": "neutral", "post_count": 1}
+  ],
+  "seeded_emerging_keywords": ["unauthorized", "widget", "screenreader"]
+}

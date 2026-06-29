@@ -1,0 +1,19 @@
+# Reference logging configuration. The app configures logging programmatically from
+# Settings (log_level / log_json); this file documents an equivalent dictConfig for
+# teams that prefer file-based logging setup.
+version: 1
+disable_existing_loggers: false
+formatters:
+  plain:
+    format: "%(asctime)s %(levelname)-7s %(name)-28s %(message)s"
+    datefmt: "%H:%M:%S"
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: plain
+    stream: ext://sys.stderr
+loggers:
+  pulseagent:
+    level: INFO
+    handlers: [console]
+    propagate: false

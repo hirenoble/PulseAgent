@@ -1,0 +1,45 @@
+# Human-readable reference of the default (demo) configuration. The runtime source of
+# truth is environment variables (see .env.example) parsed in src/pulseagent/config.py.
+profile: demo
+product_name: Acme App
+window_label: last 24h
+
+providers:
+  llm: mock            # mock | anthropic
+  embeddings: hashing  # hashing | openai
+  vector_store: memory # memory | pgvector | pinecone
+  collector: fixture   # fixture | reddit | x
+  delivery: console    # console | whatsapp
+  engine: python       # python | langgraph
+
+tree_of_thoughts:
+  beam_width: 3
+  depth: 3
+  branching_factor: 3
+  reserved_emerging_slots: 1
+
+retrieval:
+  top_k: 25
+  min_score: 0.05
+  embedding_dim: 256
+  chunk_max_chars: 1200
+  chunk_overlap_chars: 150
+
+guardrails:
+  enable_pii_scrub: true
+  enable_moderation: true
+  require_grounding: true
+  enable_faithfulness_check: true
+  max_calls_per_minute: 60
+  low_confidence_threshold: 0.55
+  volume_spike_ratio: 3.0
+
+metric_targets:
+  theme_coherence: 0.70
+  coverage: 0.75
+  emerging_theme_recall: 0.60
+  source_grounding: 1.00
+  digest_faithfulness: 0.95
+  retrieval_relevance: 0.20    # raise to >=0.50 with production embeddings
+  latency_seconds: 120.0
+  pm_rated_usefulness: 0.70

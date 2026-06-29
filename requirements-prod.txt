@@ -1,0 +1,12 @@
+# Full production stack. Install with: pip install -r requirements-prod.txt
+numpy>=1.26
+anthropic>=0.39           # LLM provider for Tree-of-Thoughts synthesis
+openai>=1.30              # production embeddings
+psycopg[binary]>=3.1      # pgvector backend
+pgvector>=0.3
+pinecone>=5.0             # alternative vector store
+praw>=7.7                 # Reddit collector
+httpx>=0.27               # X collector + WhatsApp delivery
+langgraph>=0.2            # supervisor / graph orchestration engine
+langchain-core>=0.3
+pyyaml>=6.0

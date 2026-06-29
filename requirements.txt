@@ -1,0 +1,2 @@
+# Core runtime (demo profile runs offline on this alone).
+numpy>=1.26
